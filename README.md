@@ -1,0 +1,1 @@
+# 09-Linear-Regression-dengan-Python.-Hakim-24523062-Farrel-24523031-
